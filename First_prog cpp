@@ -1,0 +1,20 @@
+ #include <iostream>  
+
+int main() {
+    int value1, value2, sum;
+              
+                  //Prompt the user to enter two numbers
+    std::cout << "Enter two numbers to add: ";
+             
+                  //Read the numbers from the user    
+std::cin >> value1 >> value2;
+
+                  //Caculate the sum using the addtion operator
+    sum = value1 + value2;
+ 
+                  //Display the result
+    std::cout << "The sum is: " << sum << std::endl;
+
+                //Return o to indicate successful execution
+    return 0; 
+}
