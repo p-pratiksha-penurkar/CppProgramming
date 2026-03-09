@@ -1,0 +1,22 @@
+#include <iostream>    //input output file library
+
+int main()     //Declare variables to hold the input values and the sum
+{
+    int value1, value2, sum;             //3 variable ,store number
+
+    std::cout << "Enter two numbers to add: ";  //user se input lene ke liye prompt
+
+    std::cin >> value1 >> value2;
+
+    
+    sum = value1 + value2;           //addition logic
+
+    std::cout << "The sum is: " << sum << std::endl;    //print the out-put
+
+    return 0;          // program successfully run 
+} 
+
+ppp@ppp-Inspiron-15-3567:~/Desktop/git-repo$ cd "/home/ppp/cpp-lan-prog/" && g++ add.cpp -o add && "/home/ppp/cpp-lan-prog/"add
+Enter two numbers to add: 22
+11
+The sum is: 33
